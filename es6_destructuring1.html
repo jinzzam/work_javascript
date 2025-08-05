@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Document</title>
+    <script>
+        let arr = ["홍길동","이순신","홍길자","김철수"];
+        let n1 = arr[0];
+        let n2 = arr[3];
+        console.log(n1, n2);    //홍길동 김철수
+
+        //배열 객체의 위치요소 반환받아서 a, b, c, d 변수에 저장
+        //destructing : 구조분해할당
+        let [a, b, c, d] = arr;
+        console.log(a, b, c, d);    //값
+
+        let [m1,,,m2] = arr;    //콤마 개수를 통해 매개변수가 몇 개 들어가는지 알 수 있음
+        console.log("@# m1,,,m2 : " + m1, m2);    //1번째, 4번째 알아서 할당됨
+        
+        //arr 배열 객체를 배열원소로 받아서 x배열 객체로 출력
+        let [...x] = arr;    
+        console.log("@# ...x : " + x);    //(4) ['홍길동', '이순신', '홍길자', '김철수']
+        
+        //all : 2개 원소를 배열객체로 출력
+        //나머지는 값으로 받음
+        let [k1, k2, ...all] = arr;    
+        console.log("@# k1, k2, ...all : "+k1, k2, all);    //
+        
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

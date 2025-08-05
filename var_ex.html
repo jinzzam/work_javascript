@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- 보편적인 위치는 여기지만 아무데나 써도 작동함 -->
+    <script>
+        var box;    //box 변수 선언
+        box = 100;  //100 출력
+        box = 30;   //값이 계속 바뀔 수 있음
+        var box = 50;   //값이 계속 바뀔 수 있음 //Java에서는 오류
+        document.write(box);    //undefined 선언만 했을 때
+        // Uncaught ReferenceError: box is not defined //선언도 안 했을 때
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

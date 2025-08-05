@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin:0;
+            padding:0;
+        }
+        #galleryZone{
+            text-align : center;
+        }
+    </style>
+    <script>
+        var num = 1;
+        function gallery(direct){
+            if(direct){
+                num++;
+            }else{
+                num--;
+            }
+            var imgTag = document.getElementById("photo");
+            // imgTag.setAttribute("src", "img/pic_2.jpg");    //src 속성에 이미지 파일을 정함
+            imgTag.setAttribute("src", "img/pic_" + num + ".jpg");    //src 속성에 이미지 파일을 정함
+        }
+    </script>
+</head>
+<body>
+    <div id="galleryZone">
+        <p>
+            <img src="img/pic_1.jpg" id="photo">
+        </p>
+        <p>
+            <!-- <button onclick="gallery()">다음</button> -->
+            <button onclick="gallery(0)">이전</button>
+            <button onclick="gallery(1)">다음</button>
+        </p>
+    </div>
+</body>
+</html>

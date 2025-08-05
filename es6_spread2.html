@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+     <title>Document</title>
+    <script>
+        const num = [1, 2, 3];
+
+        function sum(x, y, z){
+            return x+y+z;
+        }
+
+        
+        console.log(sum(1, 2, 3));  //6
+        console.log(sum(num));      //error
+        console.log(sum(...num));   //6
+        console.log(sum(10, ...num));   //13 (10+1+2)
+        
+        //...arr 가변적 매개변수 : 몇 개가 올 지 모른다.
+        function sum2(x, ...arr){
+            return [x, ...arr];
+        }
+        console.log("@# 1" + sum2("홍길동",1));  
+        console.log("@# 2"+sum2("홍길동",1, 2, "hello"));  //arr에서 1, 2, "hello"을 받음
+        
+        // (...arr, x) Uncaught SyntaxError: Rest parameter must be last formal parameter
+        // 가변적 매개변수 - 단 마지막에 작성(처음에 넣어서 오류)
+        // function sum3(...arr, x){   
+        //     return [x, ...arr];
+        // }
+        
+        // function sum4(y=10, x , z=100){  //NaN   함수의 default 매개값(마지막에 작성)   
+        function sum4(x, y=10, z=100){   //111 : x를 1로 처리
+            return x+y+z;
+        }
+        console.log(sum4(1, 10, 100));
+
+        function sum4(x, y=10, z=100){   //111 : x를 1로 처리
+            return x+y+z;
+        }
+        console.log(sum4(1, 2));   //103 : x를 1, y=2로 처리
+        console.log(sum4(1, 2, 3)); //6
+        console.log(sum4([1, 2, 3, 4])); //1,2,3,410100 (계산이 안됨)
+        console.log(sum4(...[1, 2, 3, 4])); //배열원소 1, 2, 3만 대입
+
+        </script>
+</head>
+<body>
+    
+</body>
+</html>

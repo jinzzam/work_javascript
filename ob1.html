@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // Object 객체 생성 => tv : 참조 변수(객체 이름)
+        //1번 방식 (자바와 비슷)
+        var tv = new Object();
+        // 객체 생성했으면 메소드나 속성을 추가할 수 있다.
+        tv.color = "white";     //color 속성에 흰색을 부여함
+        tv.price = 3000000;     //속성과 메소드를 여러 개 만들 수 있다.
+        tv.info = function(){   //info 라는 메소드를 구현한다.
+            document.write("tv 색상 : " + this.color + "<br>");
+            document.write("tv 가격 : " + this.price + "<br>");
+        }   //this는 자기 자신의 객체를 가리킴
+        
+        //2번 방식 (자바와 다름)
+        var car={
+            color : "black",
+            price : 5000000,
+            info : function(){
+                document.write("car 색상 : " + this.color + "<br>");
+                document.write("car 가격 : " + this.price + "<br>");
+                
+            }
+        }
+        document.write("<h1>tv 객체 메소드 호출</h1>");
+        tv.info();      //메소드 호출(tv 객체에 메소드 호출)
+        //Uncaught ReferenceError: color is not defined at tv.info
+
+        document.write("<h1>car 객체 메소드 호출</h1>");
+        car.info();      //메소드 호출(car 객체에 메소드 호출)
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

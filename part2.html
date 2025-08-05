@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var a = 10;
+        var b = 20;
+        var f = "20";
+        var result;
+
+        result = a > b;  //false
+        document.write(result,  "<br>");   
+        result = a < b;  //true
+        document.write(result,  "<br>");   
+        result = a <= b;  //true
+        document.write(result,  "<br>");   
+        result = a != b;  //true
+        document.write(result,  "<br>");   
+        result = a == b;  //false
+        document.write(result,  "<br>");
+
+        result = b == f;  //true    문자와 숫자 비교할 때 문자 안에 있는 숫자를 비교
+        document.write(result,  "<br>");   
+        result = b === f;  //false   데이터 타입까지 비교
+        document.write(result,  "<br>");   
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var today = new Date();
+        var nowYear = today.getFullYear();
+        var theDate = new Date(nowYear, 11, 31);
+        var theDateTime = theDate.getTime();
+        var todayTime = today.getTime();
+        var diffDate = theDateTime - todayTime;
+        var result = diffDate = Math.floor(diffDate / (1000*60*60*24));
+
+        document.write("@#"+nowYear + "<br>" + theDate + "<br>");
+        document.write(theDateTime + "<br>");    //1970년 1월 1일 0시 0분 0초 부터 밀리초(1/1000초)로 계산
+        document.write(diffDate + "<br>");
+        document.write(result);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

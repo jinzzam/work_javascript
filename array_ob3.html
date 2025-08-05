@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var greenArr = ["교대" ,"방배", "강남"];
+        var yellowArr = ["미금" ,"오리", "죽전"];
+
+        greenArr.splice(2, 1, "서초", "역삼");  //인덱스 2에서 1개를 삭제하고, 서초, 역삼 추가
+        console.log(greenArr);
+
+        var data1 = yellowArr.pop();    //마지막 인덱스 데이터 잘라서 data1에 저장
+        var data2 = yellowArr.shift();  //첫번째 인덱스 데이터 잘라서 data2에 저장
+        yellowArr.push(data2);      //마지막 인덱스에 삽입
+        yellowArr.unshift(data1);      //가장 첫번째 인덱스에 삽입
+       
+        console.log(data1);
+        console.log(yellowArr);
+        console.log(data2);
+        
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

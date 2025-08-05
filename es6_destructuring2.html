@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE = edge">
+    <title>Document</title>
+    <script>
+        let obj = { "name": "홍길동", "age": 20 };
+        console.log(obj);   //json 데이터 
+        /*Object
+        age : 20
+        name : "홍길동"
+        */
+
+        /*
+        XML 방식
+         <name>
+         홍길동    
+         </name>
+         <age>
+             20
+         </age>
+         */
+        //    console.log("@# obj.name : " + obj.name);    
+        //    console.log(`@# obj["name"] : ` + obj["name"]);    
+
+        // let {name} = obj;
+        // console.log("@# let {name} = obj : " + name);    //json 데이터의 name 값
+
+        // let {name, age} = obj;
+        // console.log("@# let {name, age} = obj : " + name, age);    //json 데이터의 name, age 값
+
+        // let {...arr} = obj;
+        // console.log("@# let {...arr} = obj : " + arr);    //가변 변수가 json 데이터를 받음
+
+        let person = {
+            "name": "김철수"
+            , "age": 30
+            , "job" : ["programmer", "designer"]    //json에 배열 데이터도 들어갈 수 있다.
+            , "info" : {"id" : "kkk123", "email" : "namer@naver.com"}
+        };
+        //info 데이터 제외하고 받음
+        // let{name, age, job} = person;
+        // console.log(name, age, job);    //문자, 숫자, 배열
+        
+        // "name" : "김철수" 의 김철수를 aaa로 받음
+        // let{name:aaa} = person;
+        // console.log("@# let{name:aaa} : " + aaa);
+
+        let{age : bbb, job : xxx} = person;
+        console.log(bbb, xxx);      //숫자, 배열
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>
